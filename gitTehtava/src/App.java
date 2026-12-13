@@ -5,6 +5,7 @@
 public class App {
     public static void main(String[] args) throws Exception {
         
+        // Prints stars above the numbers.
         System.out.println("*********************************");
         
         // Calls the method with numbers.
