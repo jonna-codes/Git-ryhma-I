@@ -11,6 +11,9 @@ public class App {
         // Calls the method with numbers.
         checkBigger(9, 5);
         checkBigger(2, 6);
+
+        // Prints stars beneath the numbers.
+        System.out.println("*********************************");
     }
 
     public static void checkBigger(int number1, int number2) {
